@@ -66,7 +66,7 @@ Or just say things like:
 ### Claude Code
 
 ```bash
-claude install-skill https://github.com/YangLiCodes/profile-grill
+claude install-skill https://github.com/1carusalwayswa/profile-grill
 ```
 
 ## Benchmark Results
